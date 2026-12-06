@@ -4,6 +4,7 @@
 
 ## AIM:
 To sketch and model the given component from its orthographic views with dimensions using Fusion 360 tool.
+
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 ## REQUIREMENTS:
 1. Autodesk Fusion 360
